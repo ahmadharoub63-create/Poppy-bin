@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jambiani Beach - Paradise Awaits</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        
+        .hero-section {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+        
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.8);
+        }
+        
+        .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+            z-index: 2;
+        }
+        
+        .hero-text h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        .hero-text p {
+            font-size: 1.5rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+            animation: fadeInUp 1s ease-out 0.5s both;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .content-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        
+        .welcome-section {
+            background: white;
+            padding: 3rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .welcome-section h2 {
+            font-size: 2.5rem;
+            color: #2c5aa0;
+            margin-bottom: 1.5rem;
+        }
+        
+        .welcome-section p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .feature-card h3 {
+            color: #2c5aa0;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .activities-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        .activities-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .activities-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .activity-item {
+            background: rgba(255,255,255,0.1);
+            padding: 1.5rem 2rem;
+            border-radius: 50px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        
+        .activity-item:hover {
+            background: rgba(255,255,255,0.2);
+            transform: scale(1.05);
+        }
+        
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-text p {
+                font-size: 1.2rem;
+            }
+            
+            .welcome-section h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section with Image -->
+    <section class="hero-section">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80" alt="Jambiani Beach" class="hero-image">
+        <div class="hero-text">
+            <h1>Welcome to Jambiani Beach</h1>
+            <p>Where Paradise Meets the Indian Ocean</p>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="content-section">
+        <div class="welcome-section">
+            <h2>Everybody Welcome to Jambiani Beach!</h2>
+            <p>
+                Nestled on the southeast coast of Zanzibar, Jambiani Beach is a hidden gem that offers 
+                the perfect blend of natural beauty, cultural richness, and tranquil relaxation. 
+                This pristine stretch of white sand and turquoise waters welcomes visitors from 
+                all corners of the world to experience its untouched paradise.
+            </p>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>🏖️ Pristine White Sands</h3>
+                <p>
+                    Walk barefoot on miles of powdery white sand that feels like silk beneath your feet. 
+                    The beach stretches endlessly, offering secluded spots for romantic walks or 
+                    peaceful meditation by the waves.
+                </p>
+            </div>
+            
+            <div class="feature-card">
+                <h3>🌊 Crystal Clear Waters</h3>
+                <p>
+                    Dive into the warm, crystal-clear waters of the Indian Ocean. 
+                    The gentle waves and shallow waters make it perfect for swimming, 
+                    snorkeling, and discovering vibrant marine life just offshore.
+                </p>
+            </div>
+            
+            <div class="feature-card">
+                <h3>🌅 Breathtaking Sunrises</h3>
+                <p>
+                    Wake up to spectacular sunrises that paint the sky in hues of orange, pink, and gold. 
+                    Jambiani faces east, making it one of the best spots in Zanzibar to witness 
+                    the dawn of a new day.
+                </p>
+            </div>
+            
+            <div class="feature-card">
+                <h3>🐚 Seaweed Farms</h3>
+                <p>
+                    Experience the unique sight of traditional seaweed farming, a vital part of 
+                    the local economy. Watch local women tend to their seaweed plots during low tide, 
+                    creating a fascinating cultural landscape.
+                </p>
+            </div>
+            
+            <div class="feature-card">
+                <h3>🤝 Warm Local Community</h3>
+                <p>
+                    The friendly villagers of Jambiani welcome visitors with genuine smiles and 
+                    open hearts. Experience authentic Swahili culture through interactions with 
+                    local fishermen, artisans, and families.
+                </p>
+            </div>
+            
+            <div class="feature-card">
+                <h3>🍽️ Fresh Seafood</h3>
+                <p>
+                    Savor the catch of the day at beachside restaurants. From grilled lobster to 
+                    octopus curry, the local cuisine offers an unforgettable culinary journey 
+                    featuring the freshest ingredients from the ocean.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section class="activities-section">
+        <h2>Activities for Everyone</h2>
+        <p>Whether you seek adventure or relaxation, Jambiani Beach has something special for you</p>
+        <div class="activities-list">
+            <div class="activity-item">🏄 Kitesurfing</div>
+            <div class="activity-item">🤿 Snorkeling</div>
+            <div class="activity-item">🚣 Dhow Sailing</div>
+            <div class="activity-item">🧘 Beach Yoga</div>
+            <div class="activity-item">🎣 Deep Sea Fishing</div>
+            <div class="activity-item">🚴 Village Cycling</div>
+            <div class="activity-item">🌊 Tide Pool Exploring</div>
+            <div class="activity-item">📸 Photography Tours</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Jambiani Beach. Paradise Awaits You. Karibu Sana! (You Are Very Welcome!)</p>
+    </footer>
+</body>
+</html>
